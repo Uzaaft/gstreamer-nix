@@ -1,0 +1,20 @@
+{
+  "releaseYear": 2026,
+  "releases": {
+    "1.28.1": {
+      "released": "2026-02-26",
+      "url": "https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.28.1.tar.xz",
+      "hash": "sha256-tl4v+jW9v4eYy3XCP/w9BeSE5ING/3VGhEuoUhdmRQQ="
+    },
+    "1.28.0": {
+      "released": "2026-01-27",
+      "url": "https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.28.0.tar.xz",
+      "hash": "sha256-bIZ2vDmitBCE/Ush0sN5hcaayXnAPOWVdduUWjpiOv0="
+    },
+    "1.26.11": {
+      "released": "2026-03-10",
+      "url": "https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.26.11.tar.xz",
+      "hash": "sha256-LgvRktBDjqYGpvdqlcjhZUIWdlb/7Cwrw6r27gg3+/Y="
+    }
+  }
+}
